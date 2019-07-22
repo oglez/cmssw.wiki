@@ -1,0 +1,44 @@
+Welcome to the oglez/cmssw wiki!
+
+Development in this repository (clone of CMSSW) happens in the following packages:
+- EventFilter/DTRawToDigi
+
+### The current way to add the latest development branch is the following
+
+>        cmsrel CMSSW_10_6_0_pre4
+>        cd CMSSW_10_6_0_pre4/src
+>
+>        cmsenv
+>        git cms-init
+>
+>        git cms-merge-topic oglez:Phase2_CMSSW_10_6_X_Summer2019
+
+Currently this downloads version v7.1
+
+You can check below to know the branch to be used for older versions.
+
+## Versions (newest before)
+
+
+
+### Version v7.1
+
+This is based on version [v7](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7_payload_v7.xlsx) of the payload developed on 2019_07_19 for the last runs of the MidWeek Global Runs.
+
+It can also be obtained with the following branch 
+
+>        git cms-merge-topic oglez:Phase2_CMSSW_Unpacker_v7.1
+
+It should be noted that for most useful runs before 330160 the payload used was version [v6](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7_payload_v6.xlsx) which from the point of view of the DQM and some basic variable checking it was the same content _EXCEPT_ that the station was 0 in the payload and forced to be 2 in the unpacker.
+
+Therefore if one used the v7.1 on runs before 330160 the phase-2 digis and trigger primitives would appear associated to a MB1 chamber instead of MB2 (of Wheel +2 and Sector 12). That can be avoided just by uncommenting **two** lines that look like
+
+> if (stationId==1) stationId=2;
+
+Uncomenting those lines makes the code compatible during the transition period (when there was not MB1 involved with the Phase-2 electronics), but may be incompatible whenever a MB1 chamber is connected to the Phase-2 system, as planned in the near future (as of 2019_07_22).
+
+### Obsolete first (no versioned, called v7.0) version(s)
+
+There are some versions in the GitHub repository in the previous commits of the branch _Phase2_CMSSW_10_6_X_Summer2019_v7.1_ which were not properly versioned. They are usually related to previously used versions of the payload and may be needed for analysing some older runs.
+
+Use these at your own risk.
