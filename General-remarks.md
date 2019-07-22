@@ -27,7 +27,7 @@ This is based on version [v7](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7
 
 It can also be obtained with the following branch 
 
->        git cms-merge-topic oglez:Phase2_CMSSW_Unpacker_v7.1
+>        git cms-merge-topic oglez:Phase2_CMSSW_AB7Unpacker_v7.1
 
 It should be noted that for most useful runs before 330160 the payload used was version [v6](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7_payload_v6.xlsx) which from the point of view of the DQM and some basic variable checking it was the same content _EXCEPT_ that the station was 0 in the payload and forced to be 2 in the unpacker.
 
