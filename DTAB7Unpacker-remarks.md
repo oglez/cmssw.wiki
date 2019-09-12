@@ -13,13 +13,15 @@ Development in this repository (clone of CMSSW) happens in the following package
 >
 >        git cms-merge-topic oglez:Phase2_CMSSW_10_6_X_Summer2019
 
-Currently this downloads version v7.1
+Currently this downloads version v7.1.1
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
 
+### Version v7.1.1 (bug fix on 2019_09_12)
 
+Change a sign in a transformation parameter for MB4 in the coordinate transformation for the raw trigger primitives.
 
 ### Version v7.1
 
