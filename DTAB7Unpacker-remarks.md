@@ -13,11 +13,23 @@ Development in this repository (clone of CMSSW) happens in the following package
 >
 >        git cms-merge-topic oglez:Phase2_CMSSW_10_6_X_Summer2019
 
-Currently this downloads version v7.1.1
+Currently this downloads version v8.1
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v8.1 (adapted for new payload v8)
+
+This is based on version [v8](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7_payload_v8.xlsx) of the payload developed on 2019_10_16 intended to add more information on the chi2 of the TP.
+
+It is intended to be fully backward compatible: it should read v7 data without any change (and giving the same output).
+
+It can also be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_10_6_0_pre4
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v8.1
 
 ### Version v7.1.1 (bug fix on 2019_09_12)
 
