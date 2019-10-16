@@ -21,7 +21,7 @@ You can check below to know the branch to be used for older versions.
 
 ### Version v8.1 (adapted for new payload v8)
 
-This is based on version [v8](https://twiki.cern.ch/twiki/pub/CMS/DTsx5setup/ab7_payload_v8.xlsx) of the payload developed on 2019_10_16 intended to add more information on the chi2 of the TP.
+This is based on version [v8](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v8.xlsx) of the payload developed on 2019_10_16 intended to add more information on the chi2 of the TP.
 
 It is intended to be fully backward compatible: it should read v7 data without any change (and giving the same output).
 
