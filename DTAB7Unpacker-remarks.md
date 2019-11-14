@@ -13,11 +13,23 @@ Development in this repository (clone of CMSSW) happens in the following package
 >
 >        git cms-merge-topic oglez:Phase2_CMSSW_10_6_X_Summer2019
 
-Currently this downloads version v8.1
+Currently this downloads version v9.1
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.1 (adapted for new payload v9)
+
+This is based on version [v9](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v9.xlsx) of the payload developed on 2019_11_14 with the purpose of increase the resolution on the "position/phiAngle" (now in mm/16) by giving away the chi2 information on the first word of the trigger primitive, since the chi2 is given in the (optional) third word.
+
+It is fully backward compatible since we are processing the words in the trigger primitive in the correct way associated to the firmware version (148 is the first one with the v9 of the payload) which is read from the header information of the AMCs. That said, though this version of unpacker runs over any data with the v7, v8 or v9 of the payload, the information provided may of course differ since it is originally different.
+
+It can also be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_10_6_0_pre4
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.1
 
 ### Version v8.1 (adapted for new payload v8)
 
