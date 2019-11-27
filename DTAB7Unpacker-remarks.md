@@ -11,7 +11,7 @@ Development in this repository (clone of CMSSW) happens in the following package
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_CMSSW_10_6_X_Summer2019
+>        git cms-merge-topic oglez:Phase2_CMSSW_10_6_0_pre4_Summer2019
 
 Currently this downloads version v9.1
 
