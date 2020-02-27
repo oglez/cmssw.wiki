@@ -5,19 +5,31 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest development branch is the following
 
->        cmsrel CMSSW_10_6_0_pre4
->        cd CMSSW_10_6_0_pre4/src
+>        cmsrel CMSSW_11_0_1
+>        cd CMSSW_11_0_1/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_CMSSW_10_6_0_pre4_Summer2019
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.2
 
-Currently this downloads version v9.1
+Currently this downloads version v9.2
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.2
+
+This is the version defined to be used with CMSSW_11_0_X with minor modifications of the code to have a proper access to the files in the CMSSW directory tree and also using the change in the DTDigi to directly use the 30 counts per BX when computing the time.
+
+It is not backward compatible since it uses a contructor of the DTDigi that was only available from CMSSW_11_0_X.
+
+It can be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_10_6_0_pre4
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.2
 
 ### Version v9.1 (adapted for new payload v9)
 
