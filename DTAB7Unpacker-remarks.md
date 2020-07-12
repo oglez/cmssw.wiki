@@ -5,19 +5,29 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest development branch is the following
 
->        cmsrel CMSSW_11_0_1
->        cd CMSSW_11_0_1/src
+>        cmsrel CMSSW_11_1_0
+>        cd CMSSW_11_1_0/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.2
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.3
 
-Currently this downloads version v9.2
+Currently this downloads version v9.3
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.3
+
+This is the version to be used with (and built on top of) CMSSW_11_1_X with no modifications to the actual unpacker code but some minor changes to the python configuration, mostly to taken into account the integration of the AM code in the CMSSW. It is unclear it is backward compatible, so avoid using it with previous releases.
+
+It can be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_11_1_0
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.3
 
 ### Version v9.2
 
@@ -27,7 +37,7 @@ It is not backward compatible since it uses a contructor of the DTDigi that was 
 
 It can be obtained with the following CMSSW release (it may work with others of course) and branch 
 
->        cmsrel CMSSW_10_6_0_pre4
+>        cmsrel CMSSW_11_0_1
 >        (...)
 >        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.2
 
