@@ -11,13 +11,23 @@ Development in this repository (clone of CMSSW) happens in the following package
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.3
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.4
 
-Currently this downloads version v9.3
+Currently this downloads version v9.4
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.4
+
+this is the version to be used with (and built on top of) CMSSW_11_1_X with just a simple change with respect to v9.3: this version does not correct the negative digi times/ADCCounts that are left as valid, after the firmware is correctly accounting for the time. 
+
+It can be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_11_1_0
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.4
 
 ### Version v9.3
 
