@@ -11,13 +11,23 @@ Development in this repository (clone of CMSSW) happens in the following package
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.4
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.6
 
-Currently this downloads version v9.4
+Currently this downloads version v9.6
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.6
+
+this is the version to be used with (and built on top of) CMSSW_11_1_X with just a simple change with respect to v9.4: since there are negative times for the digis, now we use a different way of counting BX with respect to the triggered one. Now the "0" is not the starting point for the BX counting relative to the trigger one, but we start on -1781 so the 0 is not a cut and just a smooth transition from "before" to "after"
+
+It can be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_11_1_0
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.6
 
 ### Version v9.4
 
