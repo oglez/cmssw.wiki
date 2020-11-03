@@ -11,13 +11,23 @@ Development in this repository (clone of CMSSW) happens in the following package
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.6
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7
 
-Currently this downloads version v9.6
+Currently this downloads version v9.7
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.7
+
+this is the version to be used with (and built on top of) CMSSW_11_1_X with just a simple change with respect to v9.6: also the way the BX counting is done for the trigger primitives has changed, from -1781 to 1782.
+
+It can be obtained with the following CMSSW release (it may work with others of course) and branch 
+
+>        cmsrel CMSSW_11_1_0
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7
 
 ### Version v9.6
 
