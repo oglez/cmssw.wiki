@@ -5,19 +5,28 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest development branch is the following
 
->        cmsrel CMSSW_11_1_0
->        cd CMSSW_11_1_0/src
+>        export SCRAM_ARCH=slc7_amd64_gcc900
+>        cmsrel CMSSW_11_2_1_patch2
+>        cd CMSSW_11_2_1_patch2/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7.1
 
-Currently this downloads version v9.7
+Currently this downloads version v9.7.1
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v9.7.1
+
+this is exactly the same as v9.7 but to be used with (and built on top of) CMSSW_11_2_1_patch2, although it should work with any later release.
+
+>        cmsrel CMSSW_11_2_1_patch2
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7.1
 
 ### Version v9.7
 
