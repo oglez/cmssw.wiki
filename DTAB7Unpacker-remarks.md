@@ -3,7 +3,7 @@ Welcome to the oglez/cmssw wiki!
 Development in this repository (clone of CMSSW) happens in the following packages:
 - EventFilter/DTRawToDigi
 
-### The current way to add the latest development branch is the following
+### The current way to add the latest recommended branch is the following
 
 >        export SCRAM_ARCH=slc7_amd64_gcc900
 >        cmsrel CMSSW_11_2_1_patch2
@@ -19,6 +19,20 @@ Currently this downloads version v9.7.1
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+### Version v11.1
+
+This is a version that is able to process the [v11](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v11.xlsx) of the payload developed on 2021_05_28 with the purpose of reading the _phiAngle_ and _phiBending_ variables as provided by the firmware, instead of making a transformation inside the unpacker.
+
+It also includes the support to produce a second collection of "trigger primitives" using the extended format intended for debugging. Currently this support is disabled in the compilation (since that format is not yet integrated in CMSSW) but it can be enabled by uncommenting the following line in [OglezDTAB7RawToDigi.h](https://github.com/oglez/cmssw/blob/Phase2_CMSSW_11_2_1_patch2/EventFilter/DTRawToDigi/interface/OglezDTAB7RawToDigi.h#L31)
+
+> //#define __COMPILATION_EXTENDED_PRIMITIVES__
+
+but for the code to actually compiles, the extended primitive class (_L1Phase2MuDTExtPhDigi_) should be accessible in the corresponding package.
+
+this version of the unpacker code is still fully backward compatible with the previous line still commented. For the record, the version v11 of the payload corresponds to the version 169, although the code runs on the later versions of the data.
+
+**NOTE**: Since the change on how the _phiAngle_ and _phiBending_ is not that relevant and due to the complication with the support of the new format, we have decided to not promote this version as "recommended" in production. It is made officially available for tests and possible studies.
 
 ### Version v9.7.1
 
