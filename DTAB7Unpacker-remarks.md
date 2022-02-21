@@ -6,19 +6,33 @@ Development in this repository (clone of CMSSW) happens in the following package
 ### The current way to add the latest recommended branch is the following
 
 >        export SCRAM_ARCH=slc7_amd64_gcc900
->        cmsrel CMSSW_11_2_1_patch2
->        cd CMSSW_11_2_1_patch2/src
+>        cmsrel CMSSW_12_2_1
+>        cd CMSSW_12_2_1/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v9.7.1
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.2
 
-Currently this downloads version v9.7.1
+Currently this downloads version v11.2
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+## Version v11.2
+
+This is a version prepared for the CMSSW_12_2_X that is currently in use for data taking at CMS for the several parts of the program to get ready for Run3. It is able to process the [v11](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v11.xlsx) of the payload and *only* that one... WE have removed the backward compatibility because of the many changes involved in the change to CMSSW_12_2_X. Specifically the new ES consumers and the use of stream types for the EDAnalyzers and EDProducers.
+
+The recipe to get this version is
+
+>        cmsrel CMSSW_12_2_1
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.2
+
+It should be noted that this version has activated by default the compatibility with the production of the second collection of  "trigger primitives" using the extended format intended for debugging. Since the data format is already included in CMSSW, its use is fully supported.
+
+However, by default the configuration file _dtab7unpacker_cfi.py_ has the flag (_produceExtendedPrimitives_) to produce the second collection set to false. You should set it to true to get the second collection in the EventRecord.
 
 ### Version v11.1
 
