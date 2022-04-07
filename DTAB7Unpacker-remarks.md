@@ -34,6 +34,8 @@ It should be noted that this version has activated by default the compatibility 
 
 However, by default the configuration file _dtab7unpacker_cfi.py_ has the flag (_produceExtendedPrimitives_) to produce the second collection set to false. You should set it to true to get the second collection in the EventRecord.
 
+**Note**: On 2022_04_07 we had to change since there was a bug in the code producing the jobs to crash. It has no impact in the results, just fixing the crashing problems. We kept the version due to that.
+
 ### Version v11.1
 
 This is a version that is able to process the [v11](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v11.xlsx) of the payload developed on 2021_05_28 with the purpose of reading the _phiAngle_ and _phiBending_ variables as provided by the firmware, instead of making a transformation inside the unpacker.
