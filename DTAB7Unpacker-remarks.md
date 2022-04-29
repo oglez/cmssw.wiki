@@ -5,24 +5,34 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest recommended branch is the following
 
->        export SCRAM_ARCH=slc7_amd64_gcc900
->        cmsrel CMSSW_12_2_1
->        cd CMSSW_12_2_1/src
+>        export SCRAM_ARCH=slc7_amd64_gcc10
+>        cmsrel CMSSW_12_3_1
+>        cd CMSSW_12_3_1/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.2
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.3
 
-Currently this downloads version v11.2
+Currently this downloads version v11.3
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
 
+## Version v11.3
+
+This is a version prepared for the CMSSW_12_3_1 that is currently the one used for data taking. From the point of view of the unpacker it is exactly the same as before, just rebased on top of CMSSW_12_3_X.
+
+the recipe to get this version is
+
+>        cmsrel CMSSW_12_3_1
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.3
+
 ## Version v11.2
 
-This is a version prepared for the CMSSW_12_2_X that is currently in use for data taking at CMS for the several parts of the program to get ready for Run3. It is able to process the [v11](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v11.xlsx) of the payload and *only* that one... WE have removed the backward compatibility because of the many changes involved in the change to CMSSW_12_2_X. Specifically the new ES consumers and the use of stream types for the EDAnalyzers and EDProducers.
+This is a version prepared for the CMSSW_12_2_X that is currently in use for data taking at CMS for the several parts of the program to get ready for Run3. It is able to process the [v11](https://gitlab.cern.ch/cms-dt-phase2/ab7_fw/raw/master/aux_data/ab7_payload_v11.xlsx) of the payload and *only* that one... We have removed the backward compatibility because of the many changes involved in the change to CMSSW_12_2_X. Specifically the new ES consumers and the use of stream types for the EDAnalyzers and EDProducers.
 
 The recipe to get this version is
 
