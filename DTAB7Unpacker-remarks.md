@@ -5,20 +5,30 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest recommended branch is the following
 
->        export SCRAM_ARCH=slc7_amd64_gcc10
->        cmsrel CMSSW_12_3_1
->        cd CMSSW_12_3_1/src
+>        export SCRAM_ARCH=el8_amd64_gcc10
+>        cmsrel CMSSW_12_4_2
+>        cd CMSSW_12_4_2/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.3
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.4
 
-Currently this downloads version v11.3
+Currently this downloads version v11.4
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+## Version v11.4
+
+This is a version prepared for the CMSSW_12_4_2 that is a request from the emulator code to get ready for the datataking in 2023. FRom the point of view of the unpacker the code works the same. A minor modification to use only a check when the correct raw fed data is introduced in order to allow some flexibility with the fed number (for special tests). Some files not included in the previous versions are also included
+
+The recipe to get this version is
+
+>        cmsrel CMSSW_12_4_2
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.4
 
 ## Version v11.3
 
