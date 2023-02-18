@@ -7,7 +7,7 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 >        export SCRAM_ARCH=el8_amd64_gcc10
 >        cmsrel CMSSW_12_6_3
->        cd CMSSW_12_6_4/src
+>        cd CMSSW_12_6_3/src
 >
 >        cmsenv
 >        git cms-init
