@@ -6,19 +6,29 @@ Development in this repository (clone of CMSSW) happens in the following package
 ### The current way to add the latest recommended branch is the following
 
 >        export SCRAM_ARCH=el8_amd64_gcc10
->        cmsrel CMSSW_12_4_2
->        cd CMSSW_12_4_2/src
+>        cmsrel CMSSW_12_6_3
+>        cd CMSSW_12_6_4/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.4
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.5
 
-Currently this downloads version v11.4
+Currently this downloads version v11.5
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+## Version v11.5
+
+This is a version prepared for the CMSSW_12_6_3 to use it in the for the commissioning in 2023. No changes in the unpacker code with respect to v11.4 described below.
+
+The recipe to get this version is
+
+>        cmsrel CMSSW_12_6_3
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.5
 
 ## Version v11.4
 
