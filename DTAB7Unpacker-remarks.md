@@ -16,6 +16,15 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 Currently this downloads version v11.6
 
+### To use the current code with other releases follow this recipe instead (first three lines may not be needed, use your criteria!)
+
+>        cmsenv
+>        git cms-init
+>        git cms-addpkg EventFilter/DTRawToDigi
+>
+>        git remote add -f oglez https://github.com/oglez/cmssw
+>        git cherry-pick -n `git rev-list oglez/Phase2_DTAB7Unpacker_v11.6...CMSSW_13_0_0`
+
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
