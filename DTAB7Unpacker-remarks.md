@@ -5,16 +5,16 @@ Development in this repository (clone of CMSSW) happens in the following package
 
 ### The current way to add the latest recommended branch is the following
 
->        export SCRAM_ARCH=el8_amd64_gcc11
->        cmsrel CMSSW_13_0_0
->        cd CMSSW_13_0_0/src
+>        export SCRAM_ARCH=el8_amd64_gcc12
+>        cmsrel CMSSW_14_0_1
+>        cd CMSSW_14_0_1/src
 >
 >        cmsenv
 >        git cms-init
 >
->        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.6
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.7
 
-Currently this downloads version v11.6
+Currently this downloads version v11.7
 
 ### To use the current code with other releases follow this recipe instead (first three lines may not be needed, use your criteria!)
 
@@ -23,11 +23,21 @@ Currently this downloads version v11.6
 >        git cms-addpkg EventFilter/DTRawToDigi
 >
 >        git remote add -f oglez https://github.com/oglez/cmssw
->        git cherry-pick -n `git rev-list oglez/Phase2_DTAB7Unpacker_v11.6...CMSSW_13_0_0`
+>        git cherry-pick -n `git rev-list oglez/Phase2_DTAB7Unpacker_v11.7...CMSSW_14_0_1`
 
 You can check below to know the branch to be used for older versions.
 
 ## Versions (newest before)
+
+## Version v11.7
+
+This is a version prepared for CMSSW_14_0_1 to use it in the slice test for the cosmics and data taking in 2024. No changes in the unpacker code but some minor changes in the monitoring messages.
+
+The recipe to get this version is
+
+>        cmsrel CMSSW_14_0_1
+>        (...)
+>        git cms-merge-topic oglez:Phase2_DTAB7Unpacker_v11.7
 
 ## Version v11.6
 
